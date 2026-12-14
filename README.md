@@ -1,4 +1,4 @@
-# Markdown Import for Word and PowerPoint
+# Markdown Import for Word, Excel and PowerPoint
 
 A Visual Studio extension that converts Word (`.docx`), PowerPoint (`.pptx`) and Excel (`.xlsx`) files to Markdown and adds the result to your project, straight from Solution Explorer.
 

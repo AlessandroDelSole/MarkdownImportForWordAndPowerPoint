@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-    <Identity Id="MarkdownImportForWordAndPowerPoint.cb87d609-1cb9-4b7f-9d60-ec6bf3cd99a4" Version="1.0" Language="en-US" Publisher="Alessandro Del Sole" />
-    <DisplayName>Markdown Import For Word And PowerPoint</DisplayName>
+    <Identity Id="MarkdownImportForWordAndPowerPoint.cb87d609-1cb9-4b7f-9d60-ec6bf3cd99a4" Version="1.1" Language="en-US" Publisher="Alessandro Del Sole" />
+    <DisplayName>Markdown Import For Word, Excel And PowerPoint</DisplayName>
     <Description>Convert Word (.docx) documents, PowerPoint (.pptx) presentations and Excel (.xlsx) workbooks into Markdown (.md) files from Visual Studio. Choose a destination folder, select an Office file, and the extension creates the Markdown file in that folder.</Description>
     <License>License.txt</License>
     <Icon>Resources\MarketplaceIcon.png</Icon>
