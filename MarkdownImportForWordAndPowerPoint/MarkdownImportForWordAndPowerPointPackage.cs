@@ -49,6 +49,7 @@ namespace MarkdownImportForWordAndPowerPoint
             await this.JoinableTaskFactory.SwitchToMainThreadAsync(cancellationToken);
             await AddMarkdownFromPowerPointCommand.InitializeAsync(this);
             await AddMarkdownFromWordCommand.InitializeAsync(this);
+            await AddMarkdownFromExcelCommand.InitializeAsync(this);
         }
 
         #endregion
