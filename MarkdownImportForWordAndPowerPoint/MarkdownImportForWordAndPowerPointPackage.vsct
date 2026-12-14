@@ -66,6 +66,13 @@
           <ButtonText>Import Markdown from Word...</ButtonText>
         </Strings>
       </Button>
+      <Button guid="guidMarkdownImportForWordAndPowerPointPackageCmdSet" id="cmdidAddMarkdownFromExcelCommand" priority="0x0100" type="Button">
+        <Parent guid="guidMarkdownImportForWordAndPowerPointPackageCmdSet" id="MyMenuGroup" />
+        <Icon guid="guidImages1" id="bmpPic1" />
+        <Strings>
+          <ButtonText>Import Markdown from Excel...</ButtonText>
+        </Strings>
+      </Button>
     </Buttons>
 
     <!--The bitmaps section is used to define the bitmaps that are used for the commands.-->
@@ -89,6 +96,7 @@
       <IDSymbol name="MyMenuGroup" value="0x1020" />
       <IDSymbol name="AddMarkdownFromPowerPointCommandId" value="0x0100" />
       <IDSymbol value="4129" name="cmdidAddMarkdownFromWordCommand" />
+      <IDSymbol value="4130" name="cmdidAddMarkdownFromExcelCommand" />
     </GuidSymbol>
 
     <GuidSymbol name="guidImages" value="{00bf8d2f-b2ac-46b5-bb1f-a245e7d0a489}">
